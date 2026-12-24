@@ -22,6 +22,7 @@
 
 - Repo này là nơi mình up các **dự án ngẫu hứng**: những thứ nho nhỏ, làm vì thích, vì thấy hay và muốn thử.
 - Phần giới thiệu của mọi dự án nằm trên trang web ở link phía trên.
+- Các dự án được lưu trữ ở **[Project-NgauHung/Các dự án ở đây nhennn](https://github.com/kaiserdevondo/Project-NgauHung/tree/main)**
 
 ---
 
